@@ -1,0 +1,8 @@
+web\RootServlet.class
+web\ServletControlador.class
+web\ServletControladorProd.class
+modelo\Cliente.class
+modelo\Producto.class
+datos\Conexion.class
+datos\ProductoDAO.class
+datos\ClienteDAO.class
